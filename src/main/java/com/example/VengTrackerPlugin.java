@@ -115,11 +115,11 @@ public class VengTrackerPlugin extends Plugin
 				if (displayName == null) continue;
 
 				String name = Text.sanitize(displayName);
-				if (partyMember.isVengeanceActive())
+				if (partyMember.isVengeanceActive() && !currentlyVenged.contains(name))
 				{
 					currentlyVenged.add(name);
 				}
-				else
+				else if (!partyMember.isVengeanceActive())
 				{
 					currentlyVenged.remove(name);
 				}
