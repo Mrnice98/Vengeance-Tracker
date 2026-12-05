@@ -104,6 +104,7 @@ public class VengTrackerPlugin extends Plugin
 	@Subscribe
 	public void onGameTick(GameTick gameTick)
 	{
+
 		final Player localPlayer = client.getLocalPlayer();
 		if (localPlayer == null || localPlayer.getName() == null) return;
 
